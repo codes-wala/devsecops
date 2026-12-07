@@ -1,0 +1,5 @@
+Windows PowerShell:
+irm https://antigravity.google/cli/install.ps1 | iex
+
+Windows Cmd:
+curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd
